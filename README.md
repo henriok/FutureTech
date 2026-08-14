@@ -11,8 +11,9 @@ Interaktiv katalog över **vetenskaper, teknologier och civics** som ett akademi
 | [`tree.html`](tree.html) | Interaktiv epokvy |
 | [`NODES.md`](NODES.md) | Textkatalog per epok |
 | [`tree.json`](tree.json) | Samma data, maskinläsbart |
+| [`UTVECKLING.md`](UTVECKLING.md) | Prosa om samhällsutvecklingen (härledd ur katalogen) |
 
-Detta repo publicerar **bara** den färdiga katalogen — inte generatorer eller övrig världsbyggnad.
+Detta repo publicerar **bara** den färdiga katalogen och en katalogbaserad utvecklingsberättelse — inte generatorer eller övrig världsbyggnad.
 
 ## Epoker
 
