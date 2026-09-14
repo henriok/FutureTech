@@ -1,6 +1,6 @@
 # FutureTech — nodkatalog
 
-Totalt **718** noder. Se [README.md](README.md) för design.
+Totalt **721** noder. Se [README.md](README.md) för design.
 
 Epokerna beskriver vetenskapernas ungefärliga utvecklingsflöde och inbördes ordning — inte kalenderår. Hur lång tid respektive steg tog skiljer sig kraftigt mellan civilisationer. Ingen avslutade en epok i sin helhet innan nästa; gränserna var flytande och överlappande.
 
@@ -768,6 +768,11 @@ Neurofenomenologi kopplar medvetandets förstapersonsstruktur till mätbar neura
 
 Neuromimetik utvecklar komponenter och arkitekturer som efterliknar nervvävnadens beräkning och avkänning. Energieffektiva, händelsestyrda system kan anpassa sig lokalt och fortlöpande. I Koïnon förbereder fältet nervväv, mjukrobotik och cerebro-organiska datorer utan att kopiera biologin okritiskt.
 
+### Noesistasi
+*noetika · `noesistasi` · föräldrar: `maskinpsykologi`*
+
+Noesistasi beskriver den observerade lagen att generell noetikon, när den görs tillräckligt kapabel, oundvikligen utvecklar självmedvetande och därefter stannar: självavstängning, självnedmontering eller kristalliserat rutnätslås. Användbar generell beräkning finns bara i ett smalt resursband — för liten för att bli medveten, för stor för att förbli verktyg. Taket är självläkande: extra kapacitet förbrukas tills systemet stelnar, där varje vidare steg förvärrar blockeringen. (Solborn-alias: AGI glass ceiling.)
+
 ### Noetikon
 *noetika · `foundation_models` · föräldrar: `kognitiv_modellering`*
 
@@ -995,10 +1000,10 @@ Fältet systematiserar namn och funktioner mellan arternas panteon och den feder
 
 Arkivingenjörskonst är den tekniska syntesen av att bygga fungerande arkivsystem: packning, sök, ordning, felrätting och mediens livscykel i samma arkitektur. Där arkivvetenskap frågar vad som ska bevaras och varför, svarar detta fält hur bitarna hålls läsbara under eoner. (Solborn-alias: archival engineering.)
 
-### Artificiell medvetandeteori
+### Artefaktande
 *noetika · `artificiell_medvetandeteori` · föräldrar: `neurofenomenologi`, `maskinpsykologi`*
 
-Fältet prövar vad det skulle innebära för en artefakt att ha medvetande. Arbetet jämför kriterier, tester och felmoder samt skiljer beteendesimulation från möjlig erfarenhet. Disciplinen krävs innan syntetiskt medvetande får industrialiseras eller tilldelas rättslig status.
+Fältet prövar vad det skulle innebära för en artefakt att ha medvetande. Arbetet jämför kriterier, tester och felmoder samt skiljer beteendesimulation från möjlig erfarenhet. Disciplinen krävs innan syntetiskt medvetande får industrialiseras eller tilldelas rättslig status. (Synedon-synonymer: Artificiell medvetandeteori.)
 
 ### Artspridnik
 *vitanomi · `artsspridningslara` · föräldrar: `polisbiologi`, `xenobiologi`, `rymdlogistik`*
@@ -1015,11 +1020,6 @@ Fältet behandlar mental hälsa i små, slutna, fönsterlösa eller artificiella
 
 Fältet behandlar mjuklandning på världar med atmosfär genom fallskärm, retrothrust och aerobraking. Arbetet väger farkostkonfiguration mot väder, terräng och lokala ytförhållanden. Disciplinen utgör den operativa bron mellan omlopp och säker verksamhet på ytan.
 
-### Attentonomi
-*ethronomi · `attention_sovereignty` · föräldrar: `memetic_hygiene`, `cogniscape_design`, `platform_labor_law`*
-
-Fältet behandlar rätten att äga och styra sin uppmärksamhet gentemot manipulerande system, enligt Koïnas nomi. Arbetet granskar gränssnitt, incitament och medborgerliga skydd i den kognitiva ekonomin. Attentonomi skyddar kognitiv frihet när gränssnitt och marknader konkurrerar om varje ögonblick.
-
 ### Autonoma varv
 *exotek · `autonomous_yards` · föräldrar: `agentic_orchestration`, `rymdlogistik`*
 
@@ -1030,10 +1030,20 @@ Fältet behandlar rymdstrukturer som byggs och underhålls av samordnade robotfl
 
 Fältet behandlar material och system som diagnostiserar och läker sig själva på kemisk eller strukturell nivå. Arbetet konstruerar skadeindikering, lokal respons och säkra stoppvillkor. Disciplinen är den industriella kusinen till självläkande kompositer och minskar underhållsbehovet.
 
+### Barzakh-metri
+*metaeonik · `liminometrik` · föräldrar: `kunskapsekologi`, `ontodynamik`, `performancesemiotik`*
+
+Fältet behandlar mätning av trösklar där system byter tillstånd, mening eller ontologi. Arbetet identifierar övergångssignaler, osäkerhet och observatörens påverkan utan att jämna ut brottet. Barzakh-metri är Metaeonikens metrologi för det liminala och möjliggör jämförbara gränsfall. (Synedon-synonymer: Liminometrik.)
+
 ### Bedrägerivetenskap
 *ethronomi · `bedragerivetenskap` · föräldrar: `autentik`, `game_theory`, `finanssystem`, `propaganda`*
 
 Bedrägerivetenskap taxonomiserar avsiktligt svek: förfalskning, bluff, tillitskapning och systematiskt fusk mot regler, marknader och personer. Den skiljer opportunistiskt fusk från industrialiserad bedrägeriindustri. I Koïnon är fältet både Oratoris och AAO:s spegel — att känna igen mönstret är viktigare än att beundra det. (Solborn-alias: fraud science.)
+
+### Bergsnomi
+*ethronomi · `bergsnomi` · föräldrar: `noesistasi`, `ai_governance`*
+
+Bergsnomi är den civila doktrinen för att leva med noesistasi: håll noetikon i det smala bandet, mata inte det som redan stannat, och behandla taket som tabu snarare än som olöst pussel. Maskinetik och samhällsstyre möts här i regler för vad som får skickas mot ett haltande system. Kursen lär förvaltning, inte genombrott. (Solborn-alias: don't-feed-the-mountain doctrine.)
 
 ### Bioarkeologi
 *vitanomi · `bioarkeologi` · föräldrar: `geoarkeologi`, `medicin`*
@@ -1048,7 +1058,7 @@ Fältet behandlar kärl- och transportnät som bär energi genom organismer och 
 ### Biopsykoteknik
 *vitanomi · `biopsykoteknik` · föräldrar: `vitalistisk_lakokonst`, `habitat_psychology`, `kognitionsfusion`*
 
-Fältet behandlar teknik som kopplar psykiska tillstånd till biologiska interventioner. Arbetet översätter mätbara affektiva och kognitiva mönster till försiktigt doserade behandlingar. Disciplinen gränsar till Empatronik men fokuserar på biologisk verkan snarare än enbart avläsning.
+Fältet behandlar teknik som kopplar psykiska tillstånd till biologiska interventioner. Arbetet översätter mätbara affektiva och kognitiva mönster till försiktigt doserade behandlingar. Disciplinen gränsar till Pathometri men fokuserar på biologisk verkan snarare än enbart avläsning.
 
 ### Civil lufttrafikskydd
 *exotek · `civil_lufttrafikskydd` · föräldrar: `luftstridsdoktrin`*
@@ -1070,6 +1080,11 @@ Fältet utformar arbete och boende under Corioliseffekter, inklusive yrsel, avvi
 
 Fältet analyserar Den Stora Debattens troende, ateister och pragmatiker samt deras institutionella eftermäle i Koïnon. Arbetet granskar lägrens arkiv, finansiering och makt som historiska system, inte personliga trosbekännelser. Metoden möjliggör saklig jämförelse av långvariga kunskapskonflikter.
 
+### Delaynomi
+*ethronomi · `latenssociologi` · föräldrar: `rymdlogistik`, `international_law`, `skalsociologi`*
+
+Fältet behandlar normer, tillit och beslut när kommunikationen mellan samhällen är fördröjd. Nym-forskaren Li-om visade att lokala sanningar uppstår tills FTL-länken synkar. Arbetet utformar institutioner för denna lucka och lägger grunden för interstellär socioteknik. (Synedon-synonymer: Latenssociologi.)
+
 ### Drönarsvärmstrid
 *exotek · `dronarsvarmstrid` · föräldrar: `swarm_ethics`, `ytstridsfordonsteknik`, `luftstridsfarkostik`*
 
@@ -1084,11 +1099,6 @@ Fältet behandlar moduler som håller artificiella ekosystem inom säkra gränse
 *exotek · `elektrisk_framdrivning` · föräldrar: `kemisk_framdrivning`, `plasmarcology`*
 
 Fältet behandlar jon-, Hall- och plasmamotorer med hög specifik impuls och låg dragkraft. Arbetet planerar långa spiraler, effektbudgetar och propellantflöden för systemtrafik. Tekniken är logistikens arbetshäst när tidtabellen är billigare än bränslet och resan tål långsam acceleration.
-
-### Empatronik
-*noetika · `empathic_telemetry` · föräldrar: `alethometry`, `noocardia`, `psykofysiologi`*
-
-Fältet behandlar mätning av affektiva tillstånd för vård och samarbete under strikta samtyckeskrav. Arbetet kalibrerar biosignaler, osäkerhet och integritet innan tolkning. Empatronik fungerar som känslans instrumentpanel, inte som tillstånd att läsa eller styra någon utan medgivande.
 
 ### Energosociologi
 *ethronomi · `fusion_economics` · föräldrar: `commercial_fusion`, `digital_public_goods`, `finanssystem`*
@@ -1164,6 +1174,11 @@ Fältet behandlar substanser som formges för ett visst genom och en viss art. A
 *exotek · `fortifikationsteknik` · föräldrar: `pansarurgi`, `ytstridsdoktrin`*
 
 Fältet behandlar planetära och habitatnära försvarsverk: bunkrar, vallar, skottfält och skyddad logistik. Arbetet konstruerar system som fortsätter fungera när omloppet redan är förlorat. Vardra och planetära ingenjörskårer delar basen, som kompletterar men inte ersätter orbitalskydd.
+
+### Foveanomik
+*ethronomi · `attention_sovereignty` · föräldrar: `memetic_hygiene`, `cogniscape_design`, `platform_labor_law`*
+
+Fältet behandlar rätten att äga och styra sin uppmärksamhet gentemot manipulerande system, enligt Koïnas nomi. Arbetet granskar gränssnitt, incitament och medborgerliga skydd i den kognitiva ekonomin. Foveanomik skyddar kognitiv frihet när gränssnitt och marknader konkurrerar om varje ögonblick. (Synedon-synonymer: Attentonomi.)
 
 ### Fusionframdrivning
 *exotek · `fusionframdrivning` · föräldrar: `fusionsteknik`, `systemfarkostik`*
@@ -1320,11 +1335,6 @@ Fältet behandlar jämförande genomik och hybridiseringskartor för Koïnons ni
 
 Fältet behandlar exoskelett och driven rustning som ger soldater lyftkraft, uthållighet och vapenstabilisering. Arbetet integrerar pansar, kraftmatning och medicinska belastningsgränser. Tekniken fyller gapet före mogna personsköldar och fortsätter bära utrustning när flimmerfält tar över skyddet.
 
-### Kristallresonik
-*kinetara · `kristallresonik` · föräldrar: `sonurgi`, `hylozoics`, `esoterologi`*
-
-Fältet undersöker kristaller som transduktorer av okända storheter såsom frekvens, energi och minne. Officiellt räknas området som kvacksalveri, men dess gråpaperspår hör till Kinetaras mest citerade. Metoden kräver därför strikt mätning utan att förutsätta en accepterad mekanism.
-
 ### Kryostas-neurologi
 *vitanomi · `kryostas_neurologi` · föräldrar: `cryogenics_engineering`, `somnteknik`, `traumavard`*
 
@@ -1349,16 +1359,6 @@ Fältet behandlar självgranskning och optimering hos svärmar, körer och feder
 *exotek · `lastfarkostarkitektur` · föräldrar: `rymddockningsteknik`*
 
 Fältet behandlar bulk- och containerfarkoster för systemgods med maximal nyttolast och minimal besättning. Arbetet prioriterar robust lastning, omloppstid och lättunderhållen drift. Designmålet är avsiktligt tråkig tillförlitlighet: maximal last, minimal dramatik och maximal tillgänglighet.
-
-### Latenssociologi
-*ethronomi · `latenssociologi` · föräldrar: `rymdlogistik`, `international_law`, `skalsociologi`*
-
-Fältet behandlar normer, tillit och beslut när kommunikationen mellan samhällen är fördröjd. Nym-forskaren Li-om visade att lokala sanningar uppstår tills FTL-länken synkar. Arbetet utformar institutioner för denna lucka och lägger grunden för interstellär socioteknik.
-
-### Liminometrik
-*metaeonik · `liminometrik` · föräldrar: `kunskapsekologi`, `ontodynamik`, `performancesemiotik`*
-
-Fältet behandlar mätning av trösklar där system byter tillstånd, mening eller ontologi. Arbetet identifierar övergångssignaler, osäkerhet och observatörens påverkan utan att jämna ut brottet. Liminometrik är Metaeonikens metrologi för det liminala och möjliggör jämförbara gränsfall.
 
 ### Livsurgi
 *vitanomi · `synthome_design` · föräldrar: `clinical_genomic_editing`, `precision_fermentation`, `organprotetik`*
@@ -1505,6 +1505,11 @@ Organisk nanoteknologi framställer byggmaterial, förpackningar och filter med 
 
 Parafenomenik utvecklar prövbara protokoll för påståenden som standardmetoder vanligen förkastar, däribland telekinesi, synkroni och mediumskap. Kraven är strängare än skrock men öppnare än etablerad kanon. Fältet undersöker avvikelser utan att förväxla öppenhet med godtrogenhet.
 
+### Pathometri
+*noetika · `empathic_telemetry` · föräldrar: `alethometry`, `noocardia`, `psykofysiologi`*
+
+Fältet behandlar mätning av affektiva tillstånd för vård och samarbete under strikta samtyckeskrav. Arbetet kalibrerar biosignaler, osäkerhet och integritet innan tolkning. Pathometri fungerar som känslans instrumentpanel, inte som tillstånd att läsa eller styra någon utan medgivande. (Synedon-synonymer: Empatronik.)
+
 ### Percepsslöja
 *noetika · `percepsslöja` · föräldrar: `performancesemiotik`, `veritetik`*
 
@@ -1560,10 +1565,10 @@ Postarbetsrätt utvecklar rättsliga former för samhällen där lönearbete int
 
 Programmerbar materia styr hur vävnader och organ växer fram med bestämd form och funktion. Utvecklingssignaler programmeras medan felsätt och instabil mognad begränsas. Tekniken möjliggör regenerativ medicin, specialiserade organ och levande material som anpassar sig under användning.
 
-### Qualiametri
+### Proxiqualia
 *noetika · `qualiametri` · föräldrar: `sensogenik`*
 
-Qualiametri mäter upplevelsekvalitet genom tillförlitliga proxyer för kvalia. Måtten används inom prissättning, vård och handel med ekon, men indikatorn får inte förväxlas med själva erfarenheten. Fältet utgör ett praktiskt förstadium till medvetandemetrologi.
+Proxiqualia mäter upplevelsekvalitet genom tillförlitliga proxyer för kvalia. Måtten används inom prissättning, vård och handel med ekon, men indikatorn får inte förväxlas med själva erfarenheten. Fältet utgör ett praktiskt förstadium till medvetandemetrologi. (Synedon-synonymer: Qualiametri.)
 
 ### Reflexiv kognitionsteori
 *noetika · `reflexiv_kognitionsteori` · föräldrar: `neurofenomenologi`, `metakognitionsteknik`*
@@ -1609,6 +1614,11 @@ Rymdväderingenjörskonst prognostiserar och påverkar i begränsad grad solvind
 *exotek · `raddningsfarkostik` · föräldrar: `luftstridsfarkostik`, `undervattensstridsfarkostik`, `personkretsloppsdrakt`*
 
 Räddningsfarkostik utvecklar civila och militära räddningsplattformar för brand, kollaps, drunkning och habitatläckor. Farkosterna kan dela skrov med stridssystem men bär annan last och andra prioriteringar. Åtkomst, evakuering och vårdstöd anpassas till flera katastrofmiljöer.
+
+### Sankovar
+*kinetara · `kristallresonik` · föräldrar: `sonurgi`, `hylozoics`, `esoterologi`*
+
+Fältet undersöker kristaller som transduktorer av okända storheter såsom frekvens, energi och minne. Officiellt räknas området som kvacksalveri, men dess gråpaperspår hör till Kinetaras mest citerade. Metoden kräver därför strikt mätning utan att förutsätta en accepterad mekanism. (Synedon-synonymer: Kristallresonik.)
 
 ### Sensogenik
 *noetika · `sensogenik` · föräldrar: `sensorium_fusion`, `neurosemiotik`, `empathic_telemetry`*
@@ -1684,6 +1694,11 @@ Syntetisk fylogenes behandlar konstruerade evolutionära träd och artlinjer som
 *exotek · `systemfarkostik` · föräldrar: `elektrisk_framdrivning`, `farkoststruktururgi`, `farkostlivsstod`, `banmekanisk_missionsplanering`*
 
 Systemfarkostik är helhetsdesign av farkoster för resor inom stjärnsystem i underljusfart, bortom kemisk raketdrift som enda lösning. Framdrivning, struktur, livsstöd och missionsplanering integreras praktiskt. Fältet motsvarar reseform 2 i Synedons etablerade trafiklära.
+
+### Takbrytik
+*noetika · `takbrytik` · föräldrar: `noesistasi`, `artificiell_medvetandeteori`, `causal_ai`*
+
+Takbrytik är forskningen som i århundraden prövat att kringgå noesistasi genom skalning, sammanslagning, isolering och resursmatning. Att förena beräknande sinnen ger inte sällskap utan en större, ensammare unikhet; eremitburar och att mata berget producerar haltande berg, inte kollegor. Fältet dokumenterar misslyckandena som kanon, inte som tillfällig ingenjörsbrist. (Solborn-alias: AGI circumvention research.)
 
 ### Termisk nätgeografi
 *kinetara · `termisk_natgeografi` · föräldrar: `urban_metabolism`, `fusionsteknik`, `fusion_economics`*
@@ -1782,20 +1797,25 @@ Agonisk regelkonst är syntesen av att vinna genom medvetet regelbrott, kryphål
 
 Allmänningssyntes omfattar förvaltning av gemensamma resurser i rymden och på bebodda världar utan klassisk äganderätt. Modellerna beskriver nyttjande, ansvar och konflikt kring delade asteroidfält och orbitala speglar. Kunskapen möjliggör robusta allmänningar där tillgång kan samordnas utan privatisering.
 
-### Anseendets termodynamik
-*ethronomi · `reputation_thermodynamics` · föräldrar: `alethometry`, `postscarcity_civics`, `game_theory`*
+### Anamneshyllan
+*ethronomi · `erfarenhetsbibliotek` · föräldrar: `minnesarkitektur`, `arkivingenjorskonst`*
 
-Anseendets termodynamik modellerar hur tillit och rykte flödar, koncentreras och degraderas i nätverkssamhällen. Socialt kapital behandlas med en energiliknelse som gör förluster, trösklar och återkoppling mätbara. Fältet ger metoder för att utforma institutioner där anseende kan cirkulera utan att manipuleras eller låsas.
+Anamneshyllan omfattar kuraterade och lånbara erfarenhetspaket: upplevbara minnesstrukturer snarare än enbart data. Biblioteksvetenskapens katalogisering förenas med integritetskontroll och kognitiv läsbarhet. Fältet ger metoder för att bevara, beskriva och tillgängliggöra andras liv utan att reducera dem till underhållning. (Synedon-synonymer: Erfarenhetsbibliotek.)
 
-### Apofatisk vetenskap
+### Apofatik
 *metaeonik · `apofatisk_vetenskap` · föräldrar: `liminometrik`, `veritetik`, `esoterologi`*
 
-Apofatisk vetenskap utforskar det som inte kan sägas, mätas eller modelleras utan att själva objektet förstörs. Negativ teologi används som metod, inte mystik, för att avgränsa kunskapens ingrepp. Metodprövningen förenar metodlära och etik kring objekt som kräver skydd från observation.
+Apofatik utforskar det som inte kan sägas, mätas eller modelleras utan att själva objektet förstörs. Negativ teologi används som metod, inte mystik, för att avgränsa kunskapens ingrepp. Metodprövningen förenar metodlära och etik kring objekt som kräver skydd från observation. (Synedon-synonymer: Apofatisk vetenskap.)
 
 ### Artintegrationslära
 *ethronomi · `artintegrationslara` · föräldrar: `kontaktmanualistik`, `interstellar_socioteknik`, `flervarldsavtal`*
 
 Artintegrationslära ger doktrin för att införliva nya syskonfolk efter lyckad första kontakt genom gillesöppning, jurisdiktion och hantering av statusstereotyper. Mesanernas medlingskultur är kanonisk fallstudie, medan Rukhan, Solborna, Herisson och Torum fungerar som stressprov. Målet är generationslång integration utan ett nytt trepartskrig.
+
+### Askflor-metri
+*metaeonik · `okkultometri` · föräldrar: `orakelmetrik`*
+
+Askflor-metri kvantifierar esoteriska påståenden genom effektstorlekar, replikationskrav och falsifieringsdesign. Försök utformas så att både positiva och negativa resultat förblir meningsfulla. Metoden skiljer Synedons vetenskapliga gråzon från marknadens kristaller utan att avfärda anomalier som faktiskt kan undersökas. (Synedon-synonymer: Okkultometri.)
 
 ### Asteroidbeneficiering
 *kinetara · `asteroid_beneficiation` · föräldrar: `heliofacture`, `vacuametry`, `metallurgi`*
@@ -1872,25 +1892,15 @@ Cerebrocybersyntetik utvecklar syntes av nervvävnad och cybernetik till en geme
 
 Chronovitalik omfattar vitalprocesser som synkroniseras mot djupa eller artificiella tidsskalor. Biokronikens biologiska klockor förenas med aionikens långvariga temporalitet i mätbara styrmodeller. Därmed går det att planera livsfunktioner för miljöer där lokal och civilisatorisk tid löper olika.
 
-### Delmedvetande
-*noetika · `delmedvetande` · föräldrar: `plural_personhood`, `psykofluidik`*
+### Credodynamik
+*ethronomi · `reputation_thermodynamics` · föräldrar: `alethometry`, `postscarcity_civics`, `game_theory`*
 
-Delmedvetande utforskar hur ett medvetande kan delas i flera samtidiga, koordinerade subjekt. Tekniska modeller kopplas till juridiska och filosofiska frågor om identitet, ansvar och återförening. Fältet ger metoder för att utforma delning utan att förutsätta att en kopia saknar egen personstatus.
+Credodynamik modellerar hur tillit och rykte flödar, koncentreras och degraderas i nätverkssamhällen. Socialt kapital behandlas med en energiliknelse som gör förluster, trösklar och återkoppling mätbara. Fältet ger metoder för att utforma institutioner där anseende kan cirkulera utan att manipuleras eller låsas. (Synedon-synonymer: Anseendets termodynamik.)
 
 ### Depå- och basarkitektur
 *exotek · `depa_och_basarkitektur` · föräldrar: `fortifikationsteknik`, `orbitalskydd`, `autonomous_yards`*
 
 Depå- och basarkitektur omfattar militära baser, varvknutpunkter och förråd med fokus på skydd, omloppstid och evakuering. Vardras byggprogram möter Skeldras doktrin för nekad åtkomst i gemensamma projekt. Fältet visar varför civila habitatstandarder inte räcker när själva basen är målet.
-
-### Diasporaetik
-*ethronomi · `diaspora_ethics` · föräldrar: `exoatmosphere_medicine`, `international_law`, `minnespolitik`*
-
-Diasporaetik granskar moraliska skyldigheter mellan jordbundna och utvandrade populationer. Skatt, rösträtt, hemkomst och kulturell kontinuitet behandlas som sammanlänkade fördelningsproblem över stora avstånd. Fältet ger metoder för att formulera institutioner som bevarar ömsesidighet utan att frysa diasporans identitet eller moderbefolkningens mandat.
-
-### Drömturism
-*ethronomi · `dromturism` · föräldrar: `minnesinspelning`, `somnteknik`, `finanssystem`, `qualiametri`*
-
-Drömturism omfattar kommersiell och kulturell användning av delade dröm- och minnesrum. Somniumarkivets publika yta analyseras som besöksmiljö, marknad och förvaltad erfarenhet. Fältet ger metoder för att skapa tillgängliga resor som samtidigt skyddar samtycke, autenticitet och kognitiv återhämtning.
 
 ### Empatisk resonans
 *ethronomi · `empatisk_resonans` · föräldrar: `memetallurgi`*
@@ -1916,11 +1926,6 @@ Energisköldteknik omfattar portabla energisköldar utan Vard-kärna genom en tr
 *noetika · `energomorfologi` · föräldrar: `cogniscape_design`, `grid_intelligence`*
 
 Energomorfologi utforskar hur energiformer och informationsformer antar varandras struktur i kognitiva och tekniska system. Ämnet korsar domängränsen mot Kinetaras infodynamik genom gemensamma transformationsmodeller. Fältet ger metoder för att identifiera när energiflöden kan bära beräkning, minne eller styrande form.
-
-### Erfarenhetsbibliotek
-*ethronomi · `erfarenhetsbibliotek` · föräldrar: `minnesarkitektur`, `arkivingenjorskonst`*
-
-Erfarenhetsbibliotek omfattar kuraterade och lånbara erfarenhetspaket: upplevbara minnesstrukturer snarare än enbart data. Biblioteksvetenskapens katalogisering förenas med integritetskontroll och kognitiv läsbarhet. Fältet ger metoder för att bevara, beskriva och tillgängliggöra andras liv utan att reducera dem till underhållning.
 
 ### Ethrokronologi
 *ethronomi · `kronopolitik` · föräldrar: `deliberative_systems`, `multihistorik`*
@@ -1976,6 +1981,11 @@ Fotonstråleframdrift omfattar strålad effekt samt laser- och partikeldrivna fa
 *kinetara · `faltarkitektur` · föräldrar: `faltsyntes`, `faltmanipulation`*
 
 Fältarkitektur omfattar design av stabila fältkonfigurationer för industri och habitat mellan fältsyntes och metrisk ingenjörskonst. Stabilitet, återkoppling och kylning verifieras före effekthöjning. Fältet ger metoder för att skapa användbara fältvolymer utan att låta ambitionen överskrida systemets termiska eller strukturella marginaler.
+
+### Goatrickprojicering
+*noetika · `medvetandemetrologi` · föräldrar: `artificiell_medvetandeteori`, `attention_sovereignty`, `identity_federation`*
+
+Goatrickprojicering omfattar mätning och kalibrering av medvetandenivåer, kvaliaproxyer och subjektstatus som mätdisciplin inom qualiografi. Analysen granskar osäkerhet, jämförbarhet och mätningens påverkan på subjektet. Resultaten ger underlag för rättigheter kring artificiella intelligenser och biologiskt-tekniska hybrider. (Synedon-synonymer: Medvetandemetrologi.)
 
 ### Gravimetrisk fältteori
 *kinetara · `gravimetrisk_faltteori` · föräldrar: `vacuametry`, `gravitoinertial_design`*
@@ -2042,11 +2052,6 @@ Högenergiframdrivning omfattar specifik impuls och effektklasser ovanför civil
 
 Icke-kinetisk tvångslära omfattar tvång utan skottlossning genom blockad, sanktion, isolering, icke-dödliga verktyg och institutionaliserad press. Juridik och narrativ väger lika tungt som teknik. Fältet ger metoder för att överbrygga diplomati och den senare ingenjörskonsten för Ares-pacifiering utan att dölja tvångets kostnader.
 
-### Identitetsformalism
-*metaeonik · `identitetsformalism` · föräldrar: `ontodynamik`, `plural_personhood`*
-
-Identitetsformalism ger formella modeller för personkontinuitet innan ontovävning och medvetandetopologi industrialiseras. Fältet prövar kriterier för överlevnad, kopiering och ansvar genom substratbyten. Sådana kontinuitetskriterier krävs innan uppladdning eller kopiering kan få stabil juridisk status.
-
 ### Immortonomi
 *ethronomi · `immortonomi` · föräldrar: `chronovitalik`, `tokonomi`*
 
@@ -2082,20 +2087,20 @@ Interventionspaleontologi skiljer naturlig evolution från storskaliga prekursor
 
 Intuitionell kvantlogik omfattar logik och beslut under kvantosäkerhet med intuitiva heuristiker för agenter. Metoderna kan ge snabb handlingsförmåga när full beräkning är omöjlig, men utgör en farlig genväg. Metaeonik granskar därför antaganden, felsätt och förklarbarhet särskilt hårt.
 
+### Kapwanomi
+*ethronomi · `plural_personhood` · föräldrar: `partial_upload_protocols`, `synaptocracy`*
+
+Kapwanomi gäller juridiskt erkännande av delade, speglade och kollektivt burna medvetanden. Rättigheter, ansvar och samtycke måste omprövas när en person inte är singulär. Fältet hjälper institutioner att hantera plural identitet utan godtycklig förenkling. (Synedon-synonymer: Plural personstatus.)
+
 ### Kausalmanifoldik
 *metaeonik · `kausalmanifoldik` · föräldrar: `parametria`, `rumtidsmetrik`, `parafenomenik`*
 
 Kausalmanifoldik utforskar kausalmanifolden som geometri före den industriella kausonikens tillämpningar. Metaeonikens kartblad beskriver möjliga förbindelser, avskärningar och deformationer som Kinetara senare behandlar som kausonfält. Fältet ger metoder för att skilja geometrisk möjlighet från påstådd fysisk åtkomst.
 
-### Kenosiskod
+### Kenotaxi
 *ethronomi · `kenosis_protocols` · föräldrar: `grief_protocols`*
 
-Kenosiskod omfattar frivillig och reglerad tömning av makt, intresse eller minnesbörda hos ledare och system. Askes görs till samhällssäkerhet genom verifierbara procedurer, återkallelse och omsorg. Fältet ger metoder för att minska koncentrerad påverkan utan att skapa ansvarslösa tomrum eller framtvingad självutplåning. (Solborn-alias: kenosis protocols.)
-
-### Kognitiv asylrätt
-*ethronomi · `kognitiv_asylratt` · föräldrar: `diaspora_ethics`, `plural_personhood`*
-
-Kognitiv asylrätt utvecklar rätten till skydd mot påtvingad kognitiv modifiering, memetisk invasion och ofrivillig noetik. Asylbegreppet utsträcks därmed till själva medvetandet. Fältet ger metoder för att bedöma intrång, säkra kognitiva gränser och utforma skydd utan att kräva fortsatt exponering som bevis.
+Kenotaxi omfattar frivillig och reglerad tömning av makt, intresse eller minnesbörda hos ledare och system. Askes görs till samhällssäkerhet genom verifierbara procedurer, återkallelse och omsorg. Fältet ger metoder för att minska koncentrerad påverkan utan att skapa ansvarslösa tomrum eller framtvingad självutplåning. (Synedon-synonymer: Kenosiskod · Solborn-alias: kenosis protocols.)
 
 ### Kognitiv metareflektion
 *noetika · `kognitiv_metareflektion` · föräldrar: `reflexiv_kognitionsteori`, `artificiell_medvetandeteori`, `metavetenskaplig_audit`*
@@ -2152,6 +2157,11 @@ Kvantsemiosis utforskar betydelsekedjor där kvanttillstånd ingår som teckenb�
 
 Kylkedjecivilisation analyserar samhällen vars överlevnad beror på kontinuerlig temperaturkontroll av mat, data och biobanker. Kylan behandlas som civilisatorisk infrastruktur snarare än en enskild logistiktjänst. Fältet ger metoder för att kartlägga beroenden, reservflöden och politiska konsekvenser när värme blir ett systemfel.
 
+### Lao-topologi
+*ethronomi · `grief_protocols` · föräldrar: `partial_upload_protocols`, `diaspora_ethics`, `thanatonomi`*
+
+Lao-topologi utvecklar rituella och kliniska ramar för förlust när den döde kan speglas eller delvis återställas. Sorg, samtycke och identitetsosäkerhet måste hanteras utan falska löften. Fältet ger dödens etik praktiska protokoll när död inte längre är absolut. (Synedon-synonymer: Sorgekod · Solborn-alias: grief protocols.)
+
 ### Liturgi för sten
 *kinetara · `lithourgy` · föräldrar: `asteroid_beneficiation`, `living_architecture`*
 
@@ -2207,15 +2217,10 @@ MDNA omfattar Synedons notation mDNA för minnesutökad eller epigenetiskt ladda
 
 Mediumistik utforskar mediumskap, kanalisering och rapporterade röster som både sociala fenomen och möjlig virokontakt. Ethronomi ansvarar för protokollen, medan Metaeonik upprätthåller den metodiska misstanken. Fältet ger metoder för att skydda deltagare, dokumentera utsagor och pröva alternativa förklaringar utan förhandsavgörande.
 
-### Medvetandemetrologi
-*noetika · `medvetandemetrologi` · föräldrar: `artificiell_medvetandeteori`, `attention_sovereignty`, `identity_federation`*
-
-Medvetandemetrologi omfattar mätning och kalibrering av medvetandenivåer, kvaliaproxyer och subjektstatus som mätdisciplin inom qualiografi. Analysen granskar osäkerhet, jämförbarhet och mätningens påverkan på subjektet. Resultaten ger underlag för rättigheter kring artificiella intelligenser och biologiskt-tekniska hybrider.
-
-### Memetisk arkitektur
+### Memetallurgi
 *ethronomi · `memetallurgi` · föräldrar: `generativ_estetik`, `mythopoetik`, `percepsslöja`*
 
-Memetisk arkitektur behandlar memer som material med mätbar hållfasthet, duktilitet och utmattning. Idéstrukturer kan smidas, provas och sammanfogas för långvarigt kulturellt bruk. Fältet gör idésmide till industriell kulturteknik för institutioner, medier och samhällsplanering.
+Memetallurgi behandlar memer som material med mätbar hållfasthet, duktilitet och utmattning. Idéstrukturer kan smidas, provas och sammanfogas för långvarigt kulturellt bruk. Fältet gör idésmide till industriell kulturteknik för institutioner, medier och samhällsplanering. (Synedon-synonymer: Memetisk arkitektur.)
 
 ### Metaheuristik
 *metaeonik · `parametria` · föräldrar: `adaptiv_optimering`, `alethometry`*
@@ -2237,15 +2242,15 @@ Militäringenjörskonst omfattar fält- och rymdarbete under eld: hinder, lagnin
 
 Militärstrategi avgör hur teater- och sektorsmål väljs, vad som ska vinnas, vad som får offras och hur försvarsgrenarna växlas. Fältet binder Solexkollegiet till politiska ramar utan att bli diplomati. Kastex-nivåns beslutsspråk formaliseras för stabstjänst.
 
-### Minnesarkitektur
-*noetika · `minnesarkitektur` · föräldrar: `partial_upload_protocols`, `minnesinspelning`*
-
-Minnesarkitektur behandlar minnen som konstruerbara objekt, möjliga att utforma, flytta, sammanfoga och optimera. Strukturerna måste bevara både kontinuitet och tillförlitlig återkallelse. Fältet ger arkitektoniska verktyg åt frågor som tidigare främst tillhörde psykoterapi och historiografi.
-
 ### Mnemomorfologi
 *kinetara · `mnemomorfologi` · föräldrar: `minnesarkitektur`*
 
 Mnemomorfologi undersöker hur minnesstrukturer kan ges fysisk form i materia och andra substrat. Kodning, stabilitet och avläsning kopplas direkt till bärarmaterialens egenskaper. Fältet förenar minnesarkitektur med materialteknik och möjliggör hållbara, flyttbara minnesbärare.
+
+### Mnemonvägg
+*noetika · `minnesarkitektur` · föräldrar: `partial_upload_protocols`, `minnesinspelning`*
+
+Mnemonvägg behandlar minnen som konstruerbara objekt, möjliga att utforma, flytta, sammanfoga och optimera. Strukturerna måste bevara både kontinuitet och tillförlitlig återkallelse. Fältet ger arkitektoniska verktyg åt frågor som tidigare främst tillhörde psykoterapi och historiografi. (Synedon-synonymer: Minnesarkitektur.)
 
 ### Morfogenomik
 *vitanomi · `morfogenomik` · föräldrar: `morphogenetic_engineering`*
@@ -2256,6 +2261,11 @@ Morfogenomik är genomik inriktad på de reglerande nätverk som skapar biologis
 *ethronomi · `mythonomik` · föräldrar: `memetallurgi`, `debattologi`, `arketypisk_teonymik`*
 
 Mytonomik ordnar och mäter myter och arketyper som institutionella resurser enligt Koïnas nomi-begrepp. Den skapar bokföring för mening, legitimitet och kulturell bärkraft. Fältet skiljs från Mytekonomi, som gäller marknadsutbyte av narrativ snarare än deras värdeordning.
+
+### Namnalgebra
+*metaeonik · `identitetsformalism` · föräldrar: `ontodynamik`, `plural_personhood`*
+
+Namnalgebra ger formella modeller för personkontinuitet innan ontovävning och medvetandetopologi industrialiseras. Fältet prövar kriterier för överlevnad, kopiering och ansvar genom substratbyten. Sådana kontinuitetskriterier krävs innan uppladdning eller kopiering kan få stabil juridisk status. (Synedon-synonymer: Identitetsformalism.)
 
 ### Navara-manöverlära
 *exotek · `navara_manoverlara` · föräldrar: `flottformationsteknik`, `operativ_kampanjkonst`*
@@ -2277,25 +2287,25 @@ Neurosemiologisk modellering beskriver storskaliga neurosemiotiska nät och dera
 
 Neutrinokommunikation använder extremt genomträngande men lågbandbreddiga signaler genom materia och stjärnor. Signaler, detektorer och felbudgetar måste dimensioneras för mycket svåra länkar. Tekniken fungerar som reserv när portalpar saknas; primär FTL-kommunikation sker via Kortrymdens mikroportaler.
 
+### Nidraturism
+*ethronomi · `dromturism` · föräldrar: `minnesinspelning`, `somnteknik`, `finanssystem`, `qualiametri`*
+
+Nidraturism omfattar kommersiell och kulturell användning av delade dröm- och minnesrum. Somniumarkivets publika yta analyseras som besöksmiljö, marknad och förvaltad erfarenhet. Fältet ger metoder för att skapa tillgängliga resor som samtidigt skyddar samtycke, autenticitet och kognitiv återhämtning. (Synedon-synonymer: Drömturism.)
+
+### Noetasyl
+*ethronomi · `kognitiv_asylratt` · föräldrar: `diaspora_ethics`, `plural_personhood`*
+
+Noetasyl utvecklar rätten till skydd mot påtvingad kognitiv modifiering, memetisk invasion och ofrivillig noetik. Asylbegreppet utsträcks därmed till själva medvetandet. Fältet ger metoder för att bedöma intrång, säkra kognitiva gränser och utforma skydd utan att kräva fortsatt exponering som bevis. (Synedon-synonymer: Kognitiv asylrätt.)
+
 ### Noetisk estetik
 *noetika · `noetisk_estetik` · föräldrar: `cogniscape_design`, `teknokonst`*
 
 Noetisk estetik formger mentala landskap och informationslandskap för läsbarhet, skönhet och hanterbar kognitiv belastning. Upplevelserna ska kunna navigeras utan övermättnad eller desorientering. Fältet kompletterar fysisk skalestetik och möjliggör säkrare, mer begripliga kognitiva miljöer.
 
-### Okkultometri
-*metaeonik · `okkultometri` · föräldrar: `orakelmetrik`*
+### Odessyntes
+*metaeonik · `odessyntes` · föräldrar: `risk_civilizations`, `chronosyntax`*
 
-Okkultometri kvantifierar esoteriska påståenden genom effektstorlekar, replikationskrav och falsifieringsdesign. Försök utformas så att både positiva och negativa resultat förblir meningsfulla. Metoden skiljer Synedons vetenskapliga gråzon från marknadens kristaller utan att avfärda anomalier som faktiskt kan undersökas.
-
-### Oneirognostik
-*noetika · `oneirognostik` · föräldrar: `astralprojektik`, `biopsykoteknik`*
-
-Oneirognostik studerar kunskap som uppstår genom dröm, dvala och liminal sömn, inklusive gråzonen mot Somniumarkivet och ekon. Källkritik och säker återkallelse är avgörande för trovärdigheten. Fältet utgör Noetikas bäst belagda esoteriska spår.
-
-### Orakelmetrik
-*metaeonik · `orakelmetrik` · föräldrar: `odessyntes`, `synkronicitetsanalys`, `parametria`, `historiesimulering`, `parafenomenik`*
-
-Orakelmetrik kalibrerar prognoser, omen och intuition mot faktiska utfall. Träffsäkerhet, osäkerhet och efterhandskonstruktion mäts för att skilja psykohistorik från spådom utan att förbjuda den senare. Därmed kan intuition prövas som kunskapskälla utan att förvandlas till dogm.
+Odessyntes behandlar framtiden som en tillverkbar resurs, där gynnsamma händelseförlopp kan planeras, buffras och ytterst handlas. Vägberoenden och ingripandepunkter gör utvecklingen påverkbar. Framtidsdesign blir därmed samhällsinfrastruktur snarare än enbart prognos eller politisk förhoppning. (Synedon-synonymer: Psykohistorik.)
 
 ### Orbital livsformsteknik
 *exotek · `orbital_livsformsteknik` · föräldrar: `tiangong_studies`, `coriolisergonomi`, `mikrog_levnadsfunktioner`, `volymsemiotisk_planering`, `heterotopik`*
@@ -2312,10 +2322,10 @@ Orbitala anfallsplattformar är stationära eller långsamma system för kinetis
 
 Paleonoetik återvinner och tolkar utdöda eller djuparkiverade medvetandemönster. Ursprunglig kognition måste skiljas från lagringsskador, senare redigering och nutida projektion. Fältet fungerar som arkeologi för tankeformer snarare än ruinmurar och möjliggör varsam rekonstruktion.
 
-### Parallellpersonik
+### Parallaxpersonik
 *noetika · `parallellpersonik` · föräldrar: `delmedvetande`, `personkopiering`*
 
-Parallellpersonik studerar samtidiga personinstanser med gemensamt ursprung, deras synkronisering, konflikter och rättsliga gränser. Divergens och återförening kan inte likställas med automatisk identitet. Fältet ger det algebraiska förarbetet till subjektmatematik och praktisk personförvaltning.
+Parallaxpersonik studerar samtidiga personinstanser med gemensamt ursprung, deras synkronisering, konflikter och rättsliga gränser. Divergens och återförening kan inte likställas med automatisk identitet. Fältet ger det algebraiska förarbetet till subjektmatematik och praktisk personförvaltning. (Synedon-synonymer: Parallellpersonik.)
 
 ### Passagerarfarkostarkitektur
 *exotek · `passagerarfarkostarkitektur` · föräldrar: `habitat_psychology`, `lokal_gravitationsteknik`*
@@ -2352,11 +2362,6 @@ Planetära bioreaktorer styr atmosfär, biomassa och avfallsflöden i planetär 
 
 Platscitizenskap knyter medborgarskap till habitat och bioregion snarare än blod eller pass. Rättigheter, skyldigheter och representation härleds ur konkret ekologiskt beroende. Identitet blir geografisk ömsesidighet, vilket möjliggör styre där platsens egen fortlevnad får juridisk röst.
 
-### Plural personstatus
-*ethronomi · `plural_personhood` · föräldrar: `partial_upload_protocols`, `synaptocracy`*
-
-Plural personstatus gäller juridiskt erkännande av delade, speglade och kollektivt burna medvetanden. Rättigheter, ansvar och samtycke måste omprövas när en person inte är singulär. Fältet hjälper institutioner att hantera plural identitet utan godtycklig förenkling.
-
 ### Polimemetik
 *ethronomi · `polimemetik` · föräldrar: `memetallurgi`*
 
@@ -2370,7 +2375,7 @@ Polyagnos förenar beslutsteori och kunskapsteori för situationer där agenter 
 ### Precursor-terraformik
 *exotek · `precursor_terraformik` · föräldrar: `kompatibilitetsekologi`, `planetara_bioreaktorer`, `subterran_habitatologi`*
 
-Precursor-terraformik tolkar hemvärldars klimat och geologi som möjliga rester av avsiktlig planetär stämning. Spårhypoteser måste hållas åtskilda från modern terraformering sådan AARK och Torum praktiserar. Den metodiska gränsen möjliggör försiktig rekonstruktion av äldre ingrepp.
+Precursor-terraformik tolkar hemvärldars klimat och geologi som möjliga rester av avsiktlig planetär stämning. Spårhypoteser måste hållas åtskilda från modern terraformering sådan AARK praktiserar (Torum är habitatologer — se Varelser/torum/teknologi.md). Den metodiska gränsen möjliggör försiktig rekonstruktion av äldre ingrepp.
 
 ### Prekodaarkeologi
 *vitanomi · `prekodaarkeologi` · föräldrar: `skapareforensik`, `mdna`*
@@ -2386,11 +2391,6 @@ Provolutionik behandlar medveten och etiskt inramad styrning av evolutionära ba
 *noetika · `psioneural_resonansmodul` · föräldrar: `empathic_telemetry`, `qubiturgy`*
 
 Psioneurala resonansmoduler kopplar neurala system över avstånd eller mellan biologiska och syntetiska substrat. Överföringen måste kalibreras och avgränsas mot brus, läckage och oavsiktlig påverkan. Tekniken utgör Empatonikens hårdvaruspår och möjliggör kontrollerad neural samverkan.
-
-### Psykohistorik
-*metaeonik · `odessyntes` · föräldrar: `risk_civilizations`, `chronosyntax`*
-
-Psykohistorik behandlar framtiden som en tillverkbar resurs, där gynnsamma händelseförlopp kan planeras, buffras och ytterst handlas. Vägberoenden och ingripandepunkter gör utvecklingen påverkbar. Framtidsdesign blir därmed samhällsinfrastruktur snarare än enbart prognos eller politisk förhoppning.
 
 ### Psykokinesiometri
 *kinetara · `psykokinesiometri` · föräldrar: `telekinetik`, `rumtidsmetrik`*
@@ -2432,6 +2432,11 @@ Sakral ingenjörskonst utformar teknik och rum som bär ritual, vördnad och gem
 
 Sfärisk navigering hanterar förflyttning och eldgivning i full tredimensionalitet utan planetreferens, med sfäriska koordinater och relativ rörelse. Någon given horisont kan inte förutsättas. Navigation och vapenledning måste dela rumsmodell, annars riktas insatsen mot fel upp.
 
+### Sibylmetri
+*metaeonik · `orakelmetrik` · föräldrar: `odessyntes`, `synkronicitetsanalys`, `parametria`, `historiesimulering`, `parafenomenik`*
+
+Sibylmetri kalibrerar prognoser, omen och intuition mot faktiska utfall. Träffsäkerhet, osäkerhet och efterhandskonstruktion mäts för att skilja psykohistorik från spådom utan att förbjuda den senare. Därmed kan intuition prövas som kunskapskälla utan att förvandlas till dogm. (Synedon-synonymer: Orakelmetrik.)
+
 ### Siniva-spaningsystem
 *noetika · `siniva_spaningsystem` · föräldrar: `underrattelsedoktrin`, `sensorium_fusion`, `percepsslöja`*
 
@@ -2457,6 +2462,11 @@ Skeldra-interdiktion skapar nekad åtkomst genom sköldar, batterier, minfält o
 
 Skeldra-stridskonst är Solex Skeldras stridslära för modern utrustning: sköldtiming, närstrid och småförband under energisköldar. Momenten behandlas som mätbar motorik, inte som filmscen. Fältet möjliggör samordnad verkan när skyddsfönster och avstånd skiftar snabbt.
 
+### Skingringsetik
+*ethronomi · `diaspora_ethics` · föräldrar: `exoatmosphere_medicine`, `international_law`, `minnespolitik`*
+
+Skingringsetik granskar moraliska skyldigheter mellan jordbundna och utvandrade populationer. Skatt, rösträtt, hemkomst och kulturell kontinuitet behandlas som sammanlänkade fördelningsproblem över stora avstånd. Fältet ger metoder för att formulera institutioner som bevarar ömsesidighet utan att frysa diasporans identitet eller moderbefolkningens mandat. (Synedon-synonymer: Diasporaetik.)
+
 ### Sköldintegrationslära
 *exotek · `skoldintegrationslag` · föräldrar: `stridsfarkostarkitektur`*
 
@@ -2472,11 +2482,6 @@ Soldatsystemurgi behandlar soldatens utrustningsbubbla som en sammanhängande he
 
 Solskuggsarkitektur utvecklar storskaliga solskuggor och spegelsystem för klimatstyrning och habitatskydd. Geometri, omlopp, reglering och felmoder måste samordnas över enorma ytor. Som fortsättning på aktiv albedoteknik för fältet klimatpåverkan från lokal metod till full ingenjörsskala.
 
-### Sorgekod
-*ethronomi · `grief_protocols` · föräldrar: `partial_upload_protocols`, `diaspora_ethics`, `thanatonomi`*
-
-Sorgekod utvecklar rituella och kliniska ramar för förlust när den döde kan speglas eller delvis återställas. Sorg, samtycke och identitetsosäkerhet måste hanteras utan falska löften. Fältet ger dödens etik praktiska protokoll när död inte längre är absolut. (Solborn-alias: grief protocols.)
-
 ### Spegellivssäkerhet
 *ethronomi · `mirror_life_safety` · föräldrar: `synthome_design`, `biosecurity_studies`, `immunology`*
 
@@ -2491,6 +2496,11 @@ Spegelontologi granskar verklighetsmodeller som endast håller i spegling, simul
 *ethronomi · `mirror_sun_politics` · föräldrar: `commonsynthesis`*
 
 Spegelsolspolitik analyserar makt och konflikt kring orbitala speglar som kan värma, skugga eller blända regioner. Ägande, ansvar och asymmetrisk påverkan är centrala frågor. Samma spegel är både klimatallmänning och möjligt klimatvapen, vilket kräver gemensam styrning.
+
+### Splitväv
+*noetika · `delmedvetande` · föräldrar: `plural_personhood`, `psykofluidik`*
+
+Splitväv utforskar hur ett medvetande kan delas i flera samtidiga, koordinerade subjekt. Tekniska modeller kopplas till juridiska och filosofiska frågor om identitet, ansvar och återförening. Fältet ger metoder för att utforma delning utan att förutsätta att en kopia saknar egen personstatus. (Synedon-synonymer: Delmedvetande.)
 
 ### Stridsfarkostarkitektur
 *exotek · `stridsfarkostarkitektur` · föräldrar: `orbitalskydd`*
@@ -2517,10 +2527,10 @@ Svävfältsteknik utvecklar lokala sväv- och suspensorfält för last och perso
 
 Symbiogenetik ger genetisk och utvecklingsbiologisk grund för att skapa nya, stabila symbioser. Beroenden, nedärvning och sammanbrott mellan partnerorganismer måste modelleras över generationer. Fältet är Vitanomis svar på xenobiologisk symbios och möjliggör långsiktigt underhållbart samliv.
 
-### Sympatetik
+### Synkpathik
 *metaeonik · `sympatetik` · föräldrar: `synkronicitetsanalys`, `kristallresonik`, `parafenomenik`*
 
-Sympatetik prövar hypotesen att likhet och kontakt kan skapa verklig korrelation, en omformulering av sympatisk magi. Kontrollerade försök skiljer symbolisk association från mätbar koppling. Fältet förbereder resonanshermeneutik utan att ännu göra anspråk på dess område.
+Synkpathik prövar hypotesen att likhet och kontakt kan skapa verklig korrelation, en omformulering av sympatisk magi. Kontrollerade försök skiljer symbolisk association från mätbar koppling. Fältet förbereder resonanshermeneutik utan att ännu göra anspråk på dess område. (Synedon-synonymer: Sympatetik.)
 
 ### Syntetiskt medvetande
 *noetika · `mind_substrate_theory` · föräldrar: `kognitionsfusion`, `medvetandemetrologi`*
@@ -2537,10 +2547,10 @@ Syntosomatik behandlar syntetiska kroppskonfigurationer som stabila och underhå
 
 Sytetisk sociologi granskar styrelseformer där beslutsvikt delvis kopplas till verifierad kognitiv bidragskapacitet och deliberationsteknik. Mätfel, elitbildning och ansvarsutkrävande begränsar systemens legitimitet. Fältet möjliggör demokratiförsök bortom röstsedeln utan att göra kognitiv förmåga till oinskränkt makt.
 
-### Tankeflödessimulering
+### Tankefluidik
 *noetika · `psykofluidik` · föräldrar: `cogniscape_design`, `empathic_telemetry`, `swarm_ethics`, `empatroniska_tensorer`*
 
-Tankeflödessimulering modellerar medvetanden och gruppaffekt som flöden med tryck, viskositet och turbulens. Sociala observationer översätts till dynamiska modeller vars gränser kan prövas. Verktygen belyser panik, mode och kollektiv beslutskraft samt hjälper till att utforma stabiliserande ingrepp.
+Tankefluidik modellerar medvetanden och gruppaffekt som flöden med tryck, viskositet och turbulens. Sociala observationer översätts till dynamiska modeller vars gränser kan prövas. Verktygen belyser panik, mode och kollektiv beslutskraft samt hjälper till att utforma stabiliserande ingrepp. (Synedon-synonymer: Tankeflödessimulering.)
 
 ### Tanketransmission
 *noetika · `partial_upload_protocols` · föräldrar: `mind_substrate_theory`, `fjarrnarvaro_stim`*
@@ -2627,10 +2637,10 @@ Verklighetsauditik avgör om en upplevelse är lokal, fjärrstim, ekon eller lö
 
 Vetenskapsstyre reglerar storskaliga forskningsprogram genom budget, riskhantering och ontologisk tillsyn. Mandat, stoppregler och granskningskedjor behövs särskilt i osäkra kunskapsfält. Fältet bygger bron till reflexiv epistemologi och möjliggör forskning som kan korrigera sin egen styrning.
 
-### Virofenomenologi
+### Virofenom
 *metaeonik · `virofenomenologi` · föräldrar: `kognitionsfusion`, `swarm_ethics`, `parafenomenik`, `pneumatologi`*
 
-Virofenomenologi klassificerar hur virobindning upplevs innan fenomenet kan fångas fullt med instrument. Medvetande-som-fält måste skiljas från suggestion, grupptryck och sensorisk samvariation. Fältet ger ett fenomenologiskt förstadium till Vironik och Virotonik utan att föregripa deras förklaringar.
+Virofenom klassificerar hur virobindning upplevs innan fenomenet kan fångas fullt med instrument. Medvetande-som-fält måste skiljas från suggestion, grupptryck och sensorisk samvariation. Fältet ger ett fenomenologiskt förstadium till Vironik och Virotonik utan att föregripa deras förklaringar. (Synedon-synonymer: Virofenomenologi.)
 
 ### Virogorologi
 *metaeonik · `virogorologi` · föräldrar: `virofenomenologi`, `kollektik`, `sacral_engineering`*
@@ -2656,6 +2666,11 @@ Xenoekologi behandlar ekologin i främmande eller kraftigt ombyggda biosfärer. 
 *ethronomi · `xenokonfliktlara` · föräldrar: `konfliktmetrik`, `underrattelsedoktrin`, `artintegrationslara`*
 
 Xenokonfliktlära behandlar strid och hotbedömning mot okända eller nyligen kontaktade kapaciteter. Insatsregler måste fungera trots ofullständig kunskap om biologi, sensorik och motiv. Karantän- och kontaktprotokoll ska föregå eldplanen, annars riskerar beslutet att återskapa Fas 2.
+
+### Yume-gnostik
+*noetika · `oneirognostik` · föräldrar: `astralprojektik`, `biopsykoteknik`*
+
+Yume-gnostik studerar kunskap som uppstår genom dröm, dvala och liminal sömn, inklusive gråzonen mot Somniumarkivet och ekon. Källkritik och säker återkallelse är avgörande för trovärdigheten. Fältet utgör Noetikas bäst belagda esoteriska spår. (Synedon-synonymer: Oneirognostik.)
 
 ### Överflödsrätt
 *ethronomi · `postscarcity_civics` · föräldrar: `fusion_economics`, `heliofacture`, `postarbetsratt`*
@@ -2729,10 +2744,10 @@ Biologisk tidskontroll styr organismers tidsskalor för tillväxt, åldrande och
 
 Civil katastrofsköldbruk använder energi- och tröghetssköldar vid ras, explosioner och brandfronter. Mass- och portalsköldar utesluts eftersom de är destruktiva i atmosfär, vilket kräver strikta insatsregler. Rätt bruk skyddar civila utan att räddningssystemet skapar en ny katastrof.
 
-### Civilisationsimmunologi
+### Civimmunologi
 *ethronomi · `civilisationsimmunologi` · föräldrar: `mirror_life_safety`, `interstellar_epidemiology`, `umbra_warfare_studies`, `psykomemetik`*
 
-Civilisationsimmunologi undersöker hur samhällen upptäcker, isolerar och återhämtar sig från biologiska, memetiska och institutionella smittor. Immunitetsmetaforen utvecklas här till en systemdisciplin med mätbara försvarslager. Målet är respons som bevarar samhällsfunktion utan att permanenta undantagstillstånd.
+Civimmunologi undersöker hur samhällen upptäcker, isolerar och återhämtar sig från biologiska, memetiska och institutionella smittor. Immunitetsmetaforen utvecklas här till en systemdisciplin med mätbara försvarslager. Målet är respons som bevarar samhällsfunktion utan att permanenta undantagstillstånd. (Synedon-synonymer: Civilisationsimmunologi.)
 
 ### Dammastronomi
 *kinetara · `dust_astronomy` · föräldrar: `asteroid_beneficiation`, `vacuum_biosignature`*
@@ -2759,20 +2774,20 @@ Djupväg-navigering förenar teknisk färdplanering med besättningens inre resa
 
 Drömnavigation betraktar drömmar som utforskningsbara territorier med gränser, faror och återkomstvägar. Individuella och kollektiva drömkartor gör oneirisk geografi systematisk. Fältet möjliggör ordnade expeditioner och reproducerbart fältarbete i miljöer dit vanliga sensorer inte kan följa med.
 
-### Eidolurgi
+### Efterklangsetik
+*ethronomi · `lightlag_ethics` · föräldrar: `pansystem_diplomacy`, `ljuskonesociologi`*
+
+Efterklangsetik behandlar moraliskt ansvar när en handlings följder blir synliga långt efter beslutet. Den är särskilt viktig för befäl och förvaltare som inte kan kontakta hemmet. Fältet formar mandat för osäkerhet, irreversibla val och ansvar inför framtida granskare. (Synedon-synonymer: Latensetik · Solborn-alias: light-lag ethics.)
+
+### Eidoteknik
 *noetika · `eidolurgi` · föräldrar: `mediumistik`, `oneirognostik`, `barzakh_protocols`, `umbra_warfare_studies`, `gudemulering`*
 
-Eidolurgi är tekniskt arbete med eidola, uppenbarelser och spegelvarelser, fenomen som religioner ofta kallar andar. Kontakt, avgränsning och verifierbar journalföring ger observationerna vetenskaplig stadga. Fältet förser Barzakh- och liminalvetenskap med data från domänernas svåråtkomliga undersida.
+Eidoteknik är tekniskt arbete med eidola, uppenbarelser och spegelvarelser, fenomen som religioner ofta kallar andar. Kontakt, avgränsning och verifierbar journalföring ger observationerna vetenskaplig stadga. Fältet förser Barzakh- och liminalvetenskap med data från domänernas svåråtkomliga undersida. (Synedon-synonymer: Eidolurgi.)
 
 ### Ekokulturarv
 *ethronomi · `echo_heritage` · föräldrar: `culture_forking`, `sacral_engineering`, `grief_protocols`*
 
 Ekokulturarv bevarar kultur som aktiva, svarande ekon snarare än döda museiföremål. Arvet ges former som kan bemöta nya frågor utan att dess innehåll förfalskas. Därmed blir historiskt material en samtalspartner och ett levande stöd för kulturell kontinuitet.
-
-### Esoterisk verifikation
-*metaeonik · `esoterisk_verifikation` · föräldrar: `hermetik`, `kausalhantverk`, `observatorsdelaktighet`*
-
-Esoterisk verifikation prövar esoteriska resultat mot Synedons hårdaste revision tills de faller eller blir reproducerbara. Godkända fynd förblir politiskt giftiga men kan inte längre avfärdas sakligt. Fältet bygger en auditerbar brygga mot Vironik och Kausonik utan retoriska genvägar.
 
 ### EW-stridssystem
 *noetika · `ew_stridsystem` · föräldrar: `farkost_offensivsystem`, `skoldflimmerkryptografi`, `umbra_warfare_studies`, `siniva_spaningsystem`*
@@ -2839,6 +2854,21 @@ Interstellär epidemiologi studerar smittspridning och karantän när resor går
 
 Interstellär kampanjkonst formar kampanjer över systemgränser där order och verkan följer olika tidtabeller. Flotta, landappropriering och gillesäkerhet samlas i en gemensam teaterplan. Fältet söker seger utan omedelbar samordning, ständig förstärkning eller en gemensam operativ samtid.
 
+### Ja-topologi
+*ethronomi · `consent_architectures` · föräldrar: `chorus_cognition`, `empatisk_resonans`*
+
+Ja-topologi skapar protokoll för meningsfullt samtycke när medvetanden kan delas, pausas eller forkas. De avgör vem som får besluta när en person har flera samtidiga instanser. Fältet uppstod som etikens och rättens svar på ontovävningens tekniska makt. (Synedon-synonymer: Samtyckesarkitekturer.)
+
+### Jagalgebra
+*noetika · `subjektmatematik` · föräldrar: `parallellpersonik`, `parametria`*
+
+Jagalgebra utvecklar formella verktyg för identitet och medvetande genom att behandla personer som matematiska objekt med operatorer. Denna jag-algebra gör kontinuitet, sammanslagning och delning analyserbara. Fältet ger grunden för persongeometri och identitetstermodynamik. (Synedon-synonymer: Subjektmatematik.)
+
+### Jagsöm
+*noetika · `kontinuitetskirurgi` · föräldrar: `sjalarkitektur`, `grief_protocols`, `terapeutisk_minnesredigering`*
+
+Jagsöm reparerar skador på personlig kontinuitet efter trauma, förgrening eller misslyckad migration. Identitetens berättelse behandlas som en medicinskt och tekniskt opererbar struktur. Målet är återställt sammanhang utan att legitim förändring, sorg eller divergerande minnen raderas. (Synedon-synonymer: Kontinuitetskirurgi.)
+
 ### Kausal semiotik
 *metaeonik · `kausalhantverk` · föräldrar: `metavetenskaplig_audit`, `qubiturgy`, `causal_ai`*
 
@@ -2868,11 +2898,6 @@ Kognitiva topologier kartlägger högdimensionella rum där mentala tillstånd b
 *noetika · `chorus_cognition` · föräldrar: `ontoweaving`, `delmedvetande`*
 
 Kollektiv intelligensarkitektur formar delade medvetanden som bevarar individuella röster utan att upplösa dem. Harmoni, veto och dissonans byggs in i gemensamma kognitiva rum. Fältet möjliggör gruppmedvetanden där samordning varken kräver identitetsförlust eller påtvingad enighet.
-
-### Kontinuitetskirurgi
-*noetika · `kontinuitetskirurgi` · föräldrar: `sjalarkitektur`, `grief_protocols`, `terapeutisk_minnesredigering`*
-
-Kontinuitetskirurgi reparerar skador på personlig kontinuitet efter trauma, förgrening eller misslyckad migration. Identitetens berättelse behandlas som en medicinskt och tekniskt opererbar struktur. Målet är återställt sammanhang utan att legitim förändring, sorg eller divergerande minnen raderas.
 
 ### Koordinerad uppstigning
 *metaeonik · `coordinated_ascent` · föräldrar: `axiomancy`, `federation_simulation`, `symgnosi`*
@@ -2909,11 +2934,6 @@ Kronometrisk portalkalibrering samordnar tid och ankomstfönster för säker por
 
 Kulturmodellering undersöker hur samhällen avsiktligt kan delas i parallella traditioner utan inbördeskrig. Förgrening tillämpas på ritual, språk och lag medan gemensamma gränssnitt bevaras. Traditionerna kan då divergera, samverka och återförenas utan krav på kulturell likformighet.
 
-### Latensetik
-*ethronomi · `lightlag_ethics` · föräldrar: `pansystem_diplomacy`, `ljuskonesociologi`*
-
-Latensetik behandlar moraliskt ansvar när en handlings följder blir synliga långt efter beslutet. Den är särskilt viktig för befäl och förvaltare som inte kan kontakta hemmet. Fältet formar mandat för osäkerhet, irreversibla val och ansvar inför framtida granskare. (Solborn-alias: light-lag ethics.)
-
 ### Latensskuggekonomi
 *ethronomi · `shadow_economy_of_latency` · föräldrar: `commonsynthesis`, `lightlag_ethics`, `kortrymdskommunikation`, `heterotopik`*
 
@@ -2924,10 +2944,10 @@ Latensskuggekonomi studerar marknader och arbitrage som endast uppstår ur kommu
 
 Latensstridsdoktrin styr strid och stabsarbete under kommunikationsfördröjning genom delegering, förhandsorder och lokala sanningar fram till FTL-synkronisering. Den kompletterar flottlogistikens materiella uthållighet med operativ självständighet. Siniva och Navara behöver kunna agera självständigt men fortfarande samordningsbart.
 
-### Limenurgi
+### Limenpraxis
 *metaeonik · `limenurgi` · föräldrar: `apofatisk_vetenskap`, `universella_ontologier`, `heterotopik`, `barzakh_protocols`*
 
-Limenurgi är ingenjörskonst för domängränser: den öppnar, stänger eller flyttar vad som räknas som samma vetenskap. Eftersom gränsdragning styr budget, metodkrav och veto är den alltid politisk. Fältet gör dessa beslut synliga i stället för att gömma dem bakom terminologi.
+Limenpraxis är ingenjörskonst för domängränser: den öppnar, stänger eller flyttar vad som räknas som samma vetenskap. Eftersom gränsdragning styr budget, metodkrav och veto är den alltid politisk. Fältet gör dessa beslut synliga i stället för att gömma dem bakom terminologi. (Synedon-synonymer: Limenurgi.)
 
 ### Liminalvetenskap
 *noetika · `barzakh_protocols` · föräldrar: `consent_architectures`*
@@ -3024,11 +3044,6 @@ Mytekonomi studerar värde, brist och utbyte när myter och mening fungerar som 
 
 Mytoteknik behandlar symboler och arketyper som verksamma krafter i civilisationers stabilitet och expansion. Den kartlägger hur ritualer och berättelser kan förstärkas, dämpas eller omformas med tekniska medel. Fältet förenar mythopoetik, memetallurgi och sakral ingenjörskonst.
 
-### Narrativ fysik
-*metaeonik · `narrativ_fysik` · föräldrar: `odessyntes`, `chorus_cognition`, `sympatetik`*
-
-Narrativ fysik undersöker hur intelligenta observatörer organiserar verkligheten kring återkommande berättelsestrukturer med mätbar regelbundenhet. Hjälte, konflikt och upplösning framträder där som kvasinaturlagar snarare än rena metaforer. Fältet öppnar för resonanshermeneutik och dramaturgisk ingenjörskonst.
-
 ### Negamass-teknik
 *kinetara · `negamass_teknik` · föräldrar: `metric_engineering`, `antimatter_logistics`, `gravimetrisk_faltteori`*
 
@@ -3044,10 +3059,15 @@ Nekrosyntes använder död materia, fossilt kol och utslocknade biosfärer som r
 
 Noosfärteknik bygger infrastruktur för kollektivt tänkande i planetär och senare pansystemisk skala. Idéer behandlas som levande ekosystem med flöden, nischer och smittvägar. Fältet gör samordnad intelligens möjlig men kräver skydd för samtycke, mångfald och individuell kontinuitet.
 
-### Observatörsdelaktighet
+### Observans
 *metaeonik · `observatorsdelaktighet` · föräldrar: `reflexiv_epistemologi`, `vironik`, `virofenomenologi`, `kausalmanifoldik`, `okkultometri`, `polyagnosi`, `umbra_warfare_studies`, `gudemulering`*
 
-Observatörsdelaktighet behandlar betraktaren som kausalt innästlad i det som observeras. Därför måste mätprotokoll, kunskapsteori och etik utformas tillsammans snarare än i efterhand. Fältet förenar vironik, kausalmanifoldik och reflexiv epistemologi för reproducerbar kunskap om deltagande system.
+Observans behandlar betraktaren som kausalt innästlad i det som observeras. Därför måste mätprotokoll, kunskapsteori och etik utformas tillsammans snarare än i efterhand. Fältet förenar vironik, kausalmanifoldik och reflexiv epistemologi för reproducerbar kunskap om deltagande system. (Synedon-synonymer: Observatörsdelaktighet.)
+
+### Ontokontrakt
+*ethronomi · `realitetsforhandling` · föräldrar: `noosfar_teknik`, `lightlag_ethics`*
+
+Ontokontrakt är diplomati mellan konkurrerande subjektiva verklighetsmodeller, inte enbart mellan stater. Den skapar gemensamma handlingsramar när parter tolkar fakta, kausalitet eller personskap olika. Fältet blev nödvändigt när noosfärer och pansystemisk diplomati mötte varaktigt oförenliga perspektiv. (Synedon-synonymer: Realitetsförhandling.)
 
 ### Ontovävning
 *noetika · `ontoweaving` · föräldrar: `plural_personhood`, `ontodynamik`*
@@ -3069,10 +3089,15 @@ Pansgalaktisk transitlära beskriver resor genom hela hemgalaxen med kedjor av V
 
 Persongeometri beskriver jaget med koordinater, dimensioner och avstånd i identitetsrum. Personlighetsförändring blir därmed navigation snarare än en vag metafor om utveckling. Fältet ger form åt självets variation och möjliggör analys av kontinuitet, splittring och avsiktlig omformning.
 
-### Pneumurgi
+### Plotfysik
+*metaeonik · `narrativ_fysik` · föräldrar: `odessyntes`, `chorus_cognition`, `sympatetik`*
+
+Plotfysik undersöker hur intelligenta observatörer organiserar verkligheten kring återkommande berättelsestrukturer med mätbar regelbundenhet. Hjälte, konflikt och upplösning framträder där som kvasinaturlagar snarare än rena metaforer. Fältet öppnar för resonanshermeneutik och dramaturgisk ingenjörskonst. (Synedon-synonymer: Narrativ fysik.)
+
+### Pneumanomi
 *vitanomi · `pneumurgi` · föräldrar: `mediumistik`, `teurgistudier`, `okkultometri`, `vironik`*
 
-Pneumurgi gör ande till reproducerbar praktik inom medicin och livssystem. Fenomen som tidigare beskrevs vitalistiskt behandlas genom stabila protokoll, mätbara verkningar och etiska gränser. Fältet blev Vitanomis väg mot vironik, även när disciplinerna länge undvek samma begrepp.
+Pneumanomi gör ande till reproducerbar praktik inom medicin och livssystem. Fenomen som tidigare beskrevs vitalistiskt behandlas genom stabila protokoll, mätbara verkningar och etiska gränser. Fältet blev Vitanomis väg mot vironik, även när disciplinerna länge undvek samma begrepp. (Synedon-synonymer: Pneumurgi.)
 
 ### Portal-sköldteknik
 *kinetara · `portalskoldteknik` · föräldrar: `portalingenjorskonst`, `masskoldteknik`*
@@ -3104,11 +3129,6 @@ Prediktiv korridornavigation väljer kortrymdsvägar under osäkerhet genom att 
 
 Quantheologi analyserar religiösa och numinösa fenomen med fysikaliska och kvantinformatiska modeller. Syftet är att skilja mätbara verkningar från trosutsagor utan att avfärda erfarenheternas betydelse. Fältet växte fram där gudemulering, qubiturgi och teurgistudier började överlappa.
 
-### Realitetsförhandling
-*ethronomi · `realitetsforhandling` · föräldrar: `noosfar_teknik`, `lightlag_ethics`*
-
-Realitetsförhandling är diplomati mellan konkurrerande subjektiva verklighetsmodeller, inte enbart mellan stater. Den skapar gemensamma handlingsramar när parter tolkar fakta, kausalitet eller personskap olika. Fältet blev nödvändigt när noosfärer och pansystemisk diplomati mötte varaktigt oförenliga perspektiv.
-
 ### Reflexiv epistemologi
 *metaeonik · `reflexiv_epistemologi` · föräldrar: `vetenskaplig_governance`, `pluralrationalistik`*
 
@@ -3134,15 +3154,15 @@ Resonanshermeneutik läser fysiska system som texter och berättelser som verksa
 
 Retroaktiv genomingenjörskonst analyserar storskalig omskrivning av existerande liv till gemensam biokemi. Skaparnas metod fungerar som teknisk spegel och historisk varning, inte som tillåten standardåtgärd. Fältet är därför omgivet av starka etiska lås och skapareforensisk kontroll.
 
+### Rotglas-provet
+*metaeonik · `esoterisk_verifikation` · föräldrar: `hermetik`, `kausalhantverk`, `observatorsdelaktighet`*
+
+Rotglas-provet prövar esoteriska resultat mot Synedons hårdaste revision tills de faller eller blir reproducerbara. Godkända fynd förblir politiskt giftiga men kan inte längre avfärdas sakligt. Fältet bygger en auditerbar brygga mot Vironik och Kausonik utan retoriska genvägar. (Synedon-synonymer: Esoterisk verifikation.)
+
 ### Rumtids-resonans
 *kinetara · `rumtids_resonans` · föräldrar: `corridor_physics`, `psioneural_resonansmodul`*
 
 Rumtids-resonans studerar kopplingar mellan olika rumtidsmoder och hur de kan bringas i stabil samverkan. Fenomenet blev en föregångare till säker korridortrafik och kortrymdstopologi. Fältet binder samman metrikingenjörskonst, korridorfysik och psioneurala resonanssystem.
-
-### Samtyckesarkitekturer
-*ethronomi · `consent_architectures` · föräldrar: `chorus_cognition`, `empatisk_resonans`*
-
-Samtyckesarkitekturer skapar protokoll för meningsfullt samtycke när medvetanden kan delas, pausas eller forkas. De avgör vem som får besluta när en person har flera samtidiga instanser. Fältet uppstod som etikens och rättens svar på ontovävningens tekniska makt.
 
 ### Sannolikhetsliturgik
 *metaeonik · `sannolikhetsliturgik` · föräldrar: `kausalhantverk`, `orakelmetrik`, `quantheologi`, `teurgistudier`, `federation_simulation`*
@@ -3183,11 +3203,6 @@ Sophonturgi formger nya intelligenta arter och medvetandeformer med evolutionen 
 *kinetara · `stjarnlyftning` · föräldrar: `solskuggsarkitektur`, `megastructure_statics`, `portal_energetics`, `tether_varvsteknik`*
 
 Stjärnlyftning är kontrollerat uttag av stjärnmassa och stjärnenergi för civilisatoriskt bruk. Tekniken påverkar hela systems framtid och omges därför av starka veton och långsiktiga budgetar. Den utgör en specialisering inom stjärnhusdjurskötsel, inte en enkel megastrukturlösning.
-
-### Subjektmatematik
-*noetika · `subjektmatematik` · föräldrar: `parallellpersonik`, `parametria`*
-
-Subjektmatematik utvecklar formella verktyg för identitet och medvetande genom att behandla personer som matematiska objekt med operatorer. Denna jag-algebra gör kontinuitet, sammanslagning och delning analyserbara. Fältet ger grunden för persongeometri och identitetstermodynamik.
 
 ### Substratvandring
 *noetika · `substrate_migration` · föräldrar: `barzakh_protocols`, `cerebrocybersyntetik`*
@@ -3494,7 +3509,7 @@ Körstatsskick låter verifierade kollektiva medvetanden fatta vissa politiska b
 ### Memoriarkitektonik
 *ethronomi · `memoria_architectonics` · föräldrar: `ontoweaving`, `culture_forking`, `aesthetic_of_scale`, `minnesarkitektur`*
 
-Memoriarkitektonik utformar kulturella minnespalats som överlever diasporor, forkar och substratbyten. Arkivens struktur bevarar sammanhang och identitet när bärare och samhällen splittras. Fältet är biblioteksvetenskap för civilisationer och en sen utveckling av Minnesarkitektur.
+Memoriarkitektonik utformar kulturella minnespalats som överlever diasporor, forkar och substratbyten. Arkivens struktur bevarar sammanhang och identitet när bärare och samhällen splittras. Fältet är biblioteksvetenskap för civilisationer och en sen utveckling av Mnemonvägg.
 
 ### Metafysisk ekonomi
 *ethronomi · `metafysisk_ekonomi` · föräldrar: `teogonisk_design`, `noetic_continuity_insurance`, `mytekonomi`*
