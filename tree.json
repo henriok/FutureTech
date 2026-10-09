@@ -44,7 +44,7 @@
       "focus": "Meta- och tvärvetenskapliga system: baskunskaper för alla utbildningar (matematik, statistik, pedagogik, metod) som skruvas mot det extrema (vironik, kausalhantverk, esoterologi, sannolikhetsliturgik) — limmet mellan domänerna och det Synedon knappt vågar kalla vetenskap."
     }
   },
-  "node_count": 721,
+  "node_count": 722,
   "nodes": [
     {
       "id": "akustik",
@@ -3070,6 +3070,17 @@
       "description": "Fältet behandlar helhetlig design av organismers metabolism, immunitet och beteendeprofiler. Arbetet samordnar genetiska ingrepp, cellfunktion och systemiska återkopplingar till en fungerande organismarkitektur. Livsurgi för arbetet från enskild genredigering till verifierbar design av hela livssystem."
     },
     {
+      "id": "lokal_faltfrikoppling",
+      "name": "Lokal fältfrikoppling",
+      "era": 2,
+      "category": "kinetara",
+      "parents": [
+        "faltmanipulation",
+        "troghetsdampning"
+      ],
+      "description": "Lokal fältfrikoppling är diskreta domännät för konstgrav och grov Td utan Vard-budget. Steget är obligatoriskt före mogen kerymot-drift och oberoende av kortrymd. (Solborn-alias: Moravec matrix.)"
+    },
+    {
       "id": "luftstridsdoktrin",
       "name": "Luftstridsdoktrin",
       "era": 2,
@@ -5967,6 +5978,18 @@
       "description": "Vard-kärnor är reaktorer som skapar och kontrollerat kollapsar Långrymdsfickor med djupadress D. Initiering, inneslutning och säker avveckling bestämmer deras användbarhet. Fusion fungerar som gnista, inte huvudbränsle, så energibudget och riskbedömning följer Vard-fysikens egna villkor."
     },
     {
+      "id": "vardassisterad_framdrivning",
+      "name": "Vardassisterad framdrivning",
+      "era": 3,
+      "category": "exotek",
+      "parents": [
+        "vardkarnor",
+        "lokal_faltfrikoppling",
+        "td_farkostintegrering"
+      ],
+      "description": "Vardassisterad framdrivning är kerymot-drift i Synedon-form: Vard-betalda fält i 1-Rymden (D ≈ 0) för systemtrafik, inte portaltransit. Den kräver Vard-kärnor och föregående lokal fältfrikoppling, men är oberoende av kortrymd. (Solborn-alias: kerymot drive.)"
+    },
+    {
       "id": "vardra_uthallighetslara",
       "name": "Vardra-uthållighetslära",
       "era": 3,
@@ -7487,19 +7510,6 @@
         "kausalarkeologi"
       ],
       "description": "Vard-ärrstudier kartlägger permanenta rumtidssår efter kollapsade kärnor eller depåer. Fältet utvecklar avlysning, riskklassning och metoder för att hindra att skadorna sprids eller utnyttjas. Det är samtidigt krigsförbrytelsevetenskapens mörka spegel och ett arkiv över förbjuden förstörelse."
-    },
-    {
-      "id": "vardassisterad_framdrivning",
-      "name": "Vardassisterad framdrivning",
-      "era": 4,
-      "category": "exotek",
-      "parents": [
-        "portal_energetics",
-        "antimaterieframdrivning",
-        "negamass_teknik",
-        "magsegelteknik"
-      ],
-      "description": "Vardassisterad framdrivning använder Vard- och metrikeffekter utan att genomföra full portaltransit. Den ligger i gråzonen mellan motor och rumtidsverktyg och ger ovanliga manöverprofiler. Nyttan är stor, men överdrivna prestandakrav och metriska bieffekter kräver hård reglering."
     },
     {
       "id": "portal_energetics",

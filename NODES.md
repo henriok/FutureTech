@@ -1,6 +1,6 @@
 # FutureTech — nodkatalog
 
-Totalt **721** noder. Se [README.md](README.md) för design.
+Totalt **722** noder. Se [README.md](README.md) för design.
 
 Epokerna beskriver vetenskapernas ungefärliga utvecklingsflöde och inbördes ordning — inte kalenderår. Hur lång tid respektive steg tog skiljer sig kraftigt mellan civilisationer. Ingen avslutade en epok i sin helhet innan nästa; gränserna var flytande och överlappande.
 
@@ -1365,6 +1365,11 @@ Fältet behandlar bulk- och containerfarkoster för systemgods med maximal nytto
 
 Fältet behandlar helhetlig design av organismers metabolism, immunitet och beteendeprofiler. Arbetet samordnar genetiska ingrepp, cellfunktion och systemiska återkopplingar till en fungerande organismarkitektur. Livsurgi för arbetet från enskild genredigering till verifierbar design av hela livssystem.
 
+### Lokal fältfrikoppling
+*kinetara · `lokal_faltfrikoppling` · föräldrar: `faltmanipulation`, `troghetsdampning`*
+
+Lokal fältfrikoppling är diskreta domännät för konstgrav och grov Td utan Vard-budget. Steget är obligatoriskt före mogen kerymot-drift och oberoende av kortrymd. (Solborn-alias: Moravec matrix.)
+
 ### Luftstridsdoktrin
 *ethronomi · `luftstridsdoktrin` · föräldrar: `stridskonstvetenskap`, `navigationsdoktrin`, `atmosfarisk_landningsteknik`, `civil_skyddsteknik`*
 
@@ -2622,6 +2627,11 @@ Vard-fysik behandlar kontrollerad deformation av 1-Rymden mot Kortrymd och Lång
 
 Vard-kärnor är reaktorer som skapar och kontrollerat kollapsar Långrymdsfickor med djupadress D. Initiering, inneslutning och säker avveckling bestämmer deras användbarhet. Fusion fungerar som gnista, inte huvudbränsle, så energibudget och riskbedömning följer Vard-fysikens egna villkor.
 
+### Vardassisterad framdrivning
+*exotek · `vardassisterad_framdrivning` · föräldrar: `vardkarnor`, `lokal_faltfrikoppling`, `td_farkostintegrering`*
+
+Vardassisterad framdrivning är kerymot-drift i Synedon-form: Vard-betalda fält i 1-Rymden (D ≈ 0) för systemtrafik, inte portaltransit. Den kräver Vard-kärnor och föregående lokal fältfrikoppling, men är oberoende av kortrymd. (Solborn-alias: kerymot drive.)
+
 ### Vardra-uthållighetslära
 *exotek · `vardra_uthallighetslara` · föräldrar: `raddningsfarkostik`, `krigsekonomi`*
 
@@ -3273,11 +3283,6 @@ Vard-depåer lagrar Vard-energi i spända Långrymdsfickor för kärnor, masskö
 *kinetara · `vardarrstudier` · föräldrar: `vardkarnor`, `kausalarkeologi`*
 
 Vard-ärrstudier kartlägger permanenta rumtidssår efter kollapsade kärnor eller depåer. Fältet utvecklar avlysning, riskklassning och metoder för att hindra att skadorna sprids eller utnyttjas. Det är samtidigt krigsförbrytelsevetenskapens mörka spegel och ett arkiv över förbjuden förstörelse.
-
-### Vardassisterad framdrivning
-*exotek · `vardassisterad_framdrivning` · föräldrar: `portal_energetics`, `antimaterieframdrivning`, `negamass_teknik`, `magsegelteknik`*
-
-Vardassisterad framdrivning använder Vard- och metrikeffekter utan att genomföra full portaltransit. Den ligger i gråzonen mellan motor och rumtidsverktyg och ger ovanliga manöverprofiler. Nyttan är stor, men överdrivna prestandakrav och metriska bieffekter kräver hård reglering.
 
 ### Vardenergi
 *kinetara · `portal_energetics` · föräldrar: `varddepaer`, `corridor_physics`, `energomorfologi`*
